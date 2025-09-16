@@ -1,0 +1,48 @@
+# 환경설정 파일
+.env
+config/database.php
+config/gabia_database.php
+
+# 민감한 설정 파일들
+config/social_config.php
+
+# 업로드 파일들
+uploads/*/
+!uploads/.gitkeep
+
+# 로그 파일
+logs/
+*.log
+
+# 캐시 파일
+cache/
+tmp/
+
+# IDE 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS 생성 파일
+.DS_Store
+Thumbs.db
+
+# 백업 파일
+*.bak
+*.backup
+*.sql
+
+# PHP 의존성
+vendor/
+composer.lock
+
+# Node.js (필요시)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# 민감한 정보
+*.key
+*.pem
+*.cert
