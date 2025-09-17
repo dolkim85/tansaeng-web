@@ -1,6 +1,6 @@
 # 환경설정 파일
 .env
-config/database.php
+# config/database.php  # 임시로 주석 처리
 config/gabia_database.php
 
 # 민감한 설정 파일들
